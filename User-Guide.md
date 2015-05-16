@@ -15,14 +15,3 @@
 3. **(Optional)** Run the `register_frames.m` section if there is stage movement or drift that must be corrected.
 4. Run the `mask_traj.m` section. This code will create `/mask_overlay` and `/mother_overlay` subfolders for each position, populate them with mask images for every frame, and output a `xy##_traj.mat` file containing the trajectories for each position. 
 5. Run the `plot_data.m` section to generate plots for the trajectories of interest. 
-
-
-
-## Code Details ##
-- The macro automates the following:
-  - Creates position subfolders in the working directory (e.g. `/xy01`) and channel subfolders (e.g. `/xy01/c1`) in every position subfolder
-  - Makes a substack of the usable frames
-  - Rotates this substack to align the traps vertically, and flips the stack upside down if necessary
-  - Threshold the phase channel images and clear the area outside the traps
-  - Subtracts background from the fluorescent channel images
-  - Saves each processed channel stack and exports individual frames in their respective subfolders as `.tif` files
