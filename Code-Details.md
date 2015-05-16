@@ -34,10 +34,12 @@ By convention, the last fluorescence channel will always be the nuclear marker c
 
 > **plot_data.m**
 
-DETAILS
+run_plot_data.m takes the trajectories produced by mask_traj.m and combines that with manually curated data for when a cell has died to visualize traces.
+This input config file contains the start/end frames of each cell's lifespan and the times of budding. The filename is of the pattern of xy01_lifespan.txt and has a data format of cell#,start,end,bud1,bud2...
+Basically, this function is a wrapper for the individual plotting scripts based on it. It horizontally concatenates every position's trajectories into all_traj; it also adds the manually curated lifespan data into a cell matrix, with the data being a cell for every position.
 
 ***
 
 > **data_single.m**
 
-DETAILS
+For now, we are also manually curating the cell cycle count, but once the Whi5 reporter is integrated, this can be automatically determined based on its localization. Plots trajectories for every cell of the input xy positions in its own subplot, along with vertical lines marking the times of cell budding.
