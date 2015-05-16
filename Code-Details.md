@@ -20,5 +20,24 @@ fluorescent channel prefixes (csv list) e.g. `c2,c3...`
 
 ***
 
-> `mask_traj.m`
+> **mask_traj.m**
 
+This code is used to generate a mask from the nuclear marker images and produce trajectories for the mother cells in each trap.
+The image is divided into colN slices for each trap as columns.
+Each column has a mask generated, and the cell with the lowest y-coord is identified as the mother cell.
+Record the mother cell's position and fluorescence for all channels; and xy_pos and trap #.
+Export masks and mask+phase overlay images.
+
+By convention, the last fluorescence channel will always be the nuclear marker channel.
+
+***
+
+> **plot_data.m**
+
+DETAILS
+
+***
+
+> **data_single.m**
+
+DETAILS
