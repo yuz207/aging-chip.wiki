@@ -1,5 +1,6 @@
-## Code Details ##
-- The macro automates the following:
+> `run_preprocess.ijm`
+
+The macro automates the following: 
   - Creates position subfolders in the working directory (e.g. `/xy01`) and channel subfolders (e.g. `/xy01/c1`) in every position subfolder
   - Makes a substack of the usable frames
   - Rotates this substack to align the traps vertically, and flips the stack upside down if necessary
@@ -7,9 +8,6 @@
   - Subtracts background from the fluorescent channel images
   - Saves each processed channel stack and exports individual frames in their respective subfolders as `.tif` files
 
-
-
- *
  * Manual steps:
  * 0) Place input image stacks in directory/data/ folder
  * 1) MANUALLY set the following variables as rows in run_preprocess_config.txt, place in directory/ folder
@@ -35,3 +33,10 @@
  * 5) Analyze particles to find bounding rectangle(s) of chip/trap features; use the upper bound & height of
  *    bounding rectangle to clear the area above/below, and fill the holes in rectangles above/below traps
  * 6) Save threshold stack as .tif, export frames individually
+
+***
+
+> `mask_traj.m`
+
+asdfasdfasdfasdf
+
