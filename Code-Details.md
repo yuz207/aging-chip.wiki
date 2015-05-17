@@ -34,9 +34,19 @@ By convention, the last fluorescence channel will always be the nuclear marker c
 
 > **plot_data.m**
 
-run_plot_data.m takes the trajectories produced by mask_traj.m and combines that with manually curated data for when a cell has died to visualize traces.
-This input config file contains the start/end frames of each cell's lifespan and the times of budding. The filename is of the pattern of xy01_lifespan.txt and has a data format of cell#,start,end,bud1,bud2...
-Basically, this function is a wrapper for the individual plotting scripts based on it. It horizontally concatenates every position's trajectories into all_traj; it also adds the manually curated lifespan data into a cell matrix, with the data being a cell for every position.
+This script acts as a wrapper for different plotting codes. It takes the trajectories produced by `mask_traj.m` stores it in a cell array (`all_traj`), with each sub-array containing one position's trajectories.
+
+It also imports the manually curated lifespan data for each position, which contains for every usable trap, the trap/mother cell #, start and end frames of the cell's chronological lifespan, and frames in which the mother cell buds. These data are also stored in a cell array (`all_lifespan`). 
+
+The required format for lifespan data in `xy##_lifespan.txt` is as follows:
+
+  > cell_ID,start,end,bud1,bud2,bud3,etc. e.g.  
+  >  
+  > `01,1,298,10,27,46,59...`  
+  > `02,1,182,12,41,66,78...`  
+  > `04,1,314,9,18,43,91...`  
+  > `...`
+
 
 ***
 
