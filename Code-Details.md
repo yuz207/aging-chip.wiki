@@ -13,7 +13,7 @@ The required format for variables in `run_preprocess_config.txt` is as follows:
   > xy positions to be processed (csv list) e.g. `01,02,03...`  
 angle of rotation of each position (csv list) e.g. `-1.3,2.6,0...`  
 start frame, end frame; range of usable frames e.g. `1,500`  
-flag for vertically flipping stack to face 'up' (csv list) e.g. `1,1,0...`
+flag for vertically flipping stack to face 'up' (csv list) e.g. `1,1,0...`  
 lower and upper threshold limits e.g. `500,1500`  
 phase channel prefix e.g. `c1`  
 fluorescent channel prefixes (csv list) e.g. `c2,c3...`
